@@ -178,3 +178,15 @@ Add the following environment variable to use an IPFS gateway
 # IPFS SUPPORT
 IPFS_GATEWAY=https://ipfs.io/ipfs/
 ```
+
+
+## Build et run Docker
+
+1. Copier `.env.example` en `.env` et remplir les variables.
+2. Build l’image :
+   docker compose build
+3. Lancer le container :
+   docker compose up -d
+4. Frontend accessible sur http://localhost:8080
+5. Healthcheck disponible, container non-root, build reproductible.
+6. Pas de données persistantes dans ce container.
